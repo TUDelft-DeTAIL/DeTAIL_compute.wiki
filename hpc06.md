@@ -6,7 +6,31 @@ You can find detailed documentation here:
 * [https://intranet.dcsc.tudelft.nl/Labs/cluster-intro.asp](https://intranet.dcsc.tudelft.nl/Labs/cluster-intro.asp) (you may need to log in with your NetID)
 * [https://hpcwiki.tudelft.nl/](https://hpcwiki.tudelft.nl/)
 
-Note that hpc06 uses the TORQUE (not SLURM) queuing system to distribute work over its nodes. 
+Note that hpc06 uses the TORQUE (not SLURM) queuing system to distribute work over its nodes.
+
+Never run a compute intensive job on the login node of the cluster. Use the queuing system. 
+
+hpc06 has limited storage and no backup. You should think about where you want to store changes to your code (e.g. GitHub or GitLab) and where you want to store your data.
 
 To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available.
 
+To log onto, or copy files to and from, hpc06 you can use a Linux-like terminal. For Linux and MacOS computers, the standard terminal works well. For Windows computers, [Git Bash](https://git-scm.com/downloads) works well.
+
+To log in:
+```shell
+ssh <NedID>@hpc06.tudelft.net
+```
+to log off:
+```shell
+exit
+```
+To copy a file from you computer to hpc06:
+```shell
+scp local.file <NedID>@hpc06.tudelft.net:remote_directory/
+```
+To copy a file from hpc06 to you computer:
+```shell
+scp <NedID>@hpc06.tudelft.net:remote_directory/remote.file local.file
+```
+
+When you log into the hpc06, you
