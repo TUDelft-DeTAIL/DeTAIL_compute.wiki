@@ -1,4 +1,4 @@
-# [Home](Home.md)
+# [Home](../wiki)
 ## hpc06
 ## GitHub
 ## GitLab
