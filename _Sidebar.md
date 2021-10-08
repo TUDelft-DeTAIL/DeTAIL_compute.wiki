@@ -1,7 +1,7 @@
 # [Home](../wiki)
 ## [hpc06](../wiki/hpc06)
 ## [TORQUE jobs](../wiki/TORQUE)
-## [Julia on a cluster](../Julia)
+## [Julia on a cluster](../wiki/Julia)
 ## [GitHub](../wiki/GitHub)
 ## [GitLab](../wiki/GitLab)
 ## [Storage](../wiki/storage)
