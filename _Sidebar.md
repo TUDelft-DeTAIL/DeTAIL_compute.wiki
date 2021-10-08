@@ -2,5 +2,5 @@
 ## [hpc06](../wiki/hpc06)
 ## TORQUE jobs
 ## [GitHub](../wiki/GitHub)
-## GitLab
+## [GitLab](../wiki/GitLab)
 ## Storage
