@@ -1,5 +1,5 @@
 # [Home](../wiki)
-## [hpc06](../wiki/New-page-1)
+## [hpc06](../wiki/hpc06)
 ## GitHub
 ## GitLab
 ## Storage
