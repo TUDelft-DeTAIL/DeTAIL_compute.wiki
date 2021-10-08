@@ -14,13 +14,13 @@ hpc06 has limited storage and no backup. You should think about where you want t
 
 To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available.
 
-To log onto, or copy files to and from, hpc06 you can use a Linux-like terminal. For Linux and MacOS computers, the standard terminal works well. For Windows computers, [Git Bash](https://git-scm.com/downloads) works well.
+To log into, or copy files to and from, hpc06 you can use a Linux-like terminal. For Linux and MacOS computers, the standard terminal works well. For Windows computers, [Git Bash](https://git-scm.com/downloads) works well.
 
 To log in:
 ```shell
 ssh <NedID>@hpc06.tudelft.net
 ```
-to log off:
+to log out:
 ```shell
 exit
 ```
@@ -33,4 +33,4 @@ To copy a file from hpc06 to you computer:
 scp <NedID>@hpc06.tudelft.net:remote_directory/remote.file local.file
 ```
 
-When you log into the hpc06, you
+There are more options and more user friendly ways to copy files. See the detailed documentation mentioned at the top of this page.
