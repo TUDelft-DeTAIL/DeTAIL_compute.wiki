@@ -12,7 +12,7 @@ Never run a compute intensive job on the login node of the cluster. Use the queu
 
 hpc06 has limited storage and no backup. You should think about where you want to store changes to your code (e.g. GitHub or GitLab) and where you want to store your data.
 
-To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available.
+To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available. You can learn how to use the command line with this [Software Carpentry lesson](https://swcarpentry.github.io/shell-novice/).
 
 To log into, or copy files to and from, hpc06 you can use a Linux-like terminal. For Linux and MacOS computers, the standard terminal works well. For Windows computers, [Git Bash](https://git-scm.com/downloads) works well.
 
