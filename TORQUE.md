@@ -28,7 +28,23 @@ cat hello.jl
 echo "running the job..."
 julia hello.jl
 ```
-Output in `jobfile.o\<jobID>` (hopefully `jobfile.e\<jobID>` is empty):
+Submit the job:
+```shell
+qsub <namd_of_job_file>
+```
+You will get output:
+```shell
+<jobID>.hpc06.hpc
+```
+Need to abort the job?
+```shell
+"qdel <jobID>"
+```
+Check the status:
+```shell
+qstat -nau <netID>
+```
+Output in `jobfile.o\<jobID>` (hopefully, the error file `jobfile.e\<jobID>` is empty):
 ```shell
 <...>:~/julia-1.6.3/bin
 Current working directory is
