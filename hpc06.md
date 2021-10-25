@@ -14,11 +14,11 @@ Here is an artist's impression of an hpc06-like cluster (images thanks to Pixaba
 
 When you log in, you enter at a login node. The power of a cluster is in the worker nodes and their cores or processors. TORQUE is used to distribute work over the available nodes and cores.
 
-Never run a compute intensive job on the login node of the cluster. You may prevent other people from loggin in. Use the queuing system to send your job to a worker node. 
+Never run a compute intensive job on the login node of the cluster. You may prevent other people from logging in. Use the queuing system to send your job to a worker node. 
 
 hpc06 has limited storage and no backup. You should think about where you want to store changes to your code (e.g. GitHub or GitLab) and where you want to store your data.
 
-To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available. You can learn how to use the command line with this [Software Carpentry lesson](https://swcarpentry.github.io/shell-novice/).
+To work on hpc06, you can use a Linux command line interface (CLI). There is no graphical user interface (GUI) available. You can learn how to use a command line with this [Software Carpentry lesson](https://swcarpentry.github.io/shell-novice/).
 
 To log into, or copy files to and from, hpc06 you can use a Linux-like terminal. For Linux and MacOS computers, the standard terminal works well. For Windows computers, [Git Bash](https://git-scm.com/downloads) works well.
 
