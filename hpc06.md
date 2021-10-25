@@ -8,6 +8,8 @@ You can find detailed documentation here:
 
 Note that hpc06 uses the TORQUE (not SLURM) queuing system to distribute work over its nodes.
 
+todo: add useful illustration here
+
 Never run a compute intensive job on the login node of the cluster. Use the queuing system. 
 
 hpc06 has limited storage and no backup. You should think about where you want to store changes to your code (e.g. GitHub or GitLab) and where you want to store your data.
@@ -18,7 +20,7 @@ To log into, or copy files to and from, hpc06 you can use a Linux-like terminal.
 
 To log in:
 ```shell
-ssh <NedID>@hpc06.tudelft.net
+ssh <NetID>@hpc06.tudelft.net
 ```
 to log out:
 ```shell
@@ -26,11 +28,11 @@ exit
 ```
 To copy a file from you computer to hpc06:
 ```shell
-scp local.file <NedID>@hpc06.tudelft.net:remote_directory/
+scp <local.file> <NetID>@hpc06.tudelft.net:<remote_directory>/
 ```
 To copy a file from hpc06 to you computer:
 ```shell
-scp <NedID>@hpc06.tudelft.net:remote_directory/remote.file local.file
+scp <NetID>@hpc06.tudelft.net:<remote_directory>/<remote.file> <local.file>
 ```
 
 There are more options and more user friendly ways to copy files. See the detailed documentation mentioned at the top of this page.
