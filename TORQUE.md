@@ -34,7 +34,7 @@ echo "Version of Julia"
 which julia
 julia -v
 
-# It's useful to have a reminder in the output file of what you are running:
+# It's useful to have a reminder of what you are running in the output file:
 echo "Program to run"
 cat hello.jl
 
@@ -51,15 +51,15 @@ The response will be:
 <jobID>.hpc06.hpc
 ```
 
-You can check the status of all your jobs with:
+You can check the status of all your jobs running in the queue with:
 ```shell
 qstat -nau <netID>
 ```
 If you need to abort a job, you will need to know the jobID:
 ```shell
-"qdel <jobID>"
+qdel <jobID>
 ```
-Once the job has finished, you will find 2 files in the directory from where you submitted the job:
+Once the job has finished, you will find 2 files in the directory you submitted the job from:
 * `jobfile.o\<jobID>` with the output and
 * `jobfile.e\<jobID>` with the errors. Hopefully this is empty
 
