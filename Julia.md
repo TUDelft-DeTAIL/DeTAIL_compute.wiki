@@ -29,4 +29,16 @@ which julia
 ```
 
 > **_REMEMBER:_**
-Do not run compute intensive calculations on the login node. See TORQUE.
+Do not run compute intensive calculations on the login node. See [TORQUE](./TORQUE.md).
+
+You can run Julia on the login node interactively by typing `julia`. However, you should only do this to install packages:
+```shell
+julia> using Pkg
+julia> Pkg.add("Example")
+```
+or to check that a package is installed:
+```shell
+julia> using Example  # this should not give an error
+julia> exit()
+```
+Packages you install will be pre-compiled and stored in your `~/.julia` directory. See also page on [Packages and Dependencies](./Dependencies.md).

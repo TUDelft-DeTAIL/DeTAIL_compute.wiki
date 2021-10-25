@@ -1,4 +1,4 @@
-#ToDo: Needs a lot more work...
+#todo: Needs a lot more work...
 
 Create a directory for your job.
 
@@ -30,7 +30,7 @@ julia hello.jl
 ```
 Submit the job:
 ```shell
-qsub <namd_of_job_file>
+qsub <name_of_job_file>
 ```
 You will get output:
 ```shell
