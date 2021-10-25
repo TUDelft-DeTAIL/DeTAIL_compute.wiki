@@ -1,51 +1,71 @@
-#todo: Needs a lot more work...
+To run your Julia program on a cluster, you will need a job file to tell the cluster what you need and how to run the program. It's a good idea to create a new directory that contains your job file, your program file(s) and any additional files you may need.
 
-Create a directory for your job.
+In this directory, you can consider using Julia's built-in development environment manager to handle dependencies. See [Packages and Dependencies](./Dependencies).
 
-Create a job file, e.g.:
+You can find good documentation about the queueing system and how to run a job [here](https://hpcwiki.tudelft.nl/index.php/Main_Page). Below is an example job file. It is a shell script with special comment lines, starting with `#PBS`, which instruct TORQUE on how to handle the script.
 ```shell
 #PBS -l nodes=1:ppn=1:typel
-# Mail me when the job ends for any reason
+# The first line specifies the number of nodes and
+# the number of processors, or cores, per node.
+# Optionally, you can specify the type of the node.
+# 
+# Some jobs take a long time. The following lines tell the
+# queueing system to send an e-mail when the job ends
+# and where to send it.
 #PBS -m ae
-# This is my email address
 #PBS -M <name>@tudelft.nl
 
-# Go to the directory where I entered the qsub command
+# Change to the directory from where you submitted the job
 cd $PBS_O_WORKDIR
 
-# Activate the Julia version I want, hopefully coming soon
+# Activate the Julia version you want, hopefully coming soon
 # module load julia/1.6.3
 
-echo "$PATH is"
+# check your environment
+echo "\$PATH is"
 echo $PATH
+
+# record where you submitted the job from
 echo "Current working directory is"
 pwd
+
+# record which Julia is used:
 echo "Version of Julia"
 which julia
 julia -v
+
+# It's useful to have a reminder in the output file of what you are running:
 echo "Program to run"
 cat hello.jl
+
+# Now run the job:
 echo "running the job..."
-julia hello.jl
+julia hello.jl  # this is suitable when running on one core on one node
 ```
-Submit the job:
+You can now submit the job as follows:
 ```shell
 qsub <name_of_job_file>
 ```
-You will get output:
+The response will be:
 ```shell
 <jobID>.hpc06.hpc
 ```
-Need to abort the job?
-```shell
-"qdel <jobID>"
-```
-Check the status:
+
+You can check the status of all your jobs with:
 ```shell
 qstat -nau <netID>
 ```
-Output in `jobfile.o\<jobID>` (hopefully, the error file `jobfile.e\<jobID>` is empty):
+If you need to abort a job, you will need to know the jobID:
 ```shell
+"qdel <jobID>"
+```
+Once the job has finished, you will find 2 files in the directory from where you submitted the job:
+* `jobfile.o\<jobID>` with the output and
+* `jobfile.e\<jobID>` with the errors. Hopefully this is empty
+
+Here is the contents of the output file:
+```shell
+$PATH is
 <...>:~/julia-1.6.3/bin
 Current working directory is
 /home/<netID>/testjob
@@ -57,3 +77,5 @@ println("Hello Susan")
 running the job...
 Hello Susan
 ```
+
+To get the most out of the cores and nodes of a cluster, you can consider parallel computing. Julia has four ways to do this. You can find the [Julia documentation here](https://docs.julialang.org/en/v1/manual/parallel-computing/).
