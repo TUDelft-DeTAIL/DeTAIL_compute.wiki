@@ -8,9 +8,13 @@ You can find detailed documentation here:
 
 Note that hpc06 uses the TORQUE (not SLURM) queuing system to distribute work over its nodes.
 
-todo: add useful illustration here
+Here is an artist's impression of an hpc06-like cluster (images thanks to Pixabay [1](https://pixabay.com/illustrations/snail-silhouette-to-crawl-animal-1314465/) [2](https://pixabay.com/vectors/rabbit-animal-logo-pet-bunny-6577849/) [3](https://pixabay.com/vectors/rabbit-animal-bunny-hare-ears-2798808/) [4](https://pixabay.com/vectors/hare-rabbit-silhouette-animal-fur-5467204/)):
 
-Never run a compute intensive job on the login node of the cluster. Use the queuing system. 
+![Artists impression of hpc06](./artists_hpc06.png)
+
+When you log in, you enter at a login node. The power of a cluster is in the worker nodes and their cores or processors. TORQUE is used to distribute work over the available nodes and cores.
+
+Never run a compute intensive job on the login node of the cluster. You may prevent other people from loggin in. Use the queuing system to send your job to a worker node. 
 
 hpc06 has limited storage and no backup. You should think about where you want to store changes to your code (e.g. GitHub or GitLab) and where you want to store your data.
 
