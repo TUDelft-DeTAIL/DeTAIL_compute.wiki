@@ -5,7 +5,7 @@ No backups will be made of your files on the hpc06. If you delete something, eve
 
 Transferring files to and from your laptop is described at the end of the [hpc06 page](./hpc06).
 
-Alternatively, you can transfer files to the TU Delft network storage drives, directly from the cluster.
+Alternatively, you can transfer files to the TU Delft network storage drives, directly from the cluster. (Details may change over time.)
 
 * Personal Drive (H:)
   - /tudelft/\$USER/staff-homes/\<first initial of your surname>/\<NetID>
@@ -28,6 +28,6 @@ Alternatively, you can transfer files to the TU Delft network storage drives, di
 
 Requests for a Project Drive or for more storage should be sent to your [FIM (Faculty ICT Manager)](https://intranet.tudelft.nl/en/-/faculty-it-manager).
 
-For more information see 'How to access your Windows network shares' [at the end of this hpc wiki page](https://hpcwiki.tudelft.nl/index.php/How_to_log_in).
+For more information see ['How to access your Windows network shares'](https://hpcwiki.tudelft.nl/index.php/How_to_log_in#How_to_access_your_Windows_network_shares).
 
-If you are working on a TU Delft managed Windows laptop and you are on our campus network, or are connected via eduVPN, the network drives mentioned above will appear automatically in the File Explorer. For alternative ways to access these drives, [see here](https://webdata.tudelft.nl/).
+If you are working on a TU Delft managed Windows laptop and you are on the campus network, or are connected via eduVPN, the network drives mentioned above will appear automatically in your File Explorer. For alternative ways to access these drives, [see here](https://webdata.tudelft.nl/).
