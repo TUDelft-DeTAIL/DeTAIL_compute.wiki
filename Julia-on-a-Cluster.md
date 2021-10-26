@@ -41,4 +41,4 @@ or to check that a package is installed:
 julia> using Example  # this should not give an error
 julia> exit()
 ```
-Packages you install will be pre-compiled and stored in your `~/.julia` directory. See also [Packages and Dependencies](./Dependencies).
+Packages you install will be pre-compiled and stored in your `~/.julia` directory. See also [Packages and Dependencies](./Packages-and-Dependencies).
