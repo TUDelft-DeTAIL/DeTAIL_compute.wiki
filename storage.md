@@ -5,7 +5,7 @@ No backups will be made of your files on the hpc06. If you delete something, eve
 
 Transferring files to and from your laptop is described at the end of the [hpc06 page](./hpc06).
 
-Alternatively, you can transfer files to the TU Delft network storage drives, directly from the cluster. (Details may change over time.)
+Alternatively, you can transfer files to the TU Delft network storage drives, directly from the cluster. (Details may change over time. October 2021.)
 
 * Personal Drive (H:)
   - /tudelft/\$USER/staff-homes/\<first initial of your surname>/\<NetID>
