@@ -24,19 +24,23 @@ cd $PBS_O_WORKDIR
 # check your environment
 echo "\$PATH is"
 echo $PATH
+echo
 
 # record where you submitted the job from
 echo "Current working directory is"
 pwd
+echo
 
 # record which Julia is used:
 echo "Version of Julia"
 which julia
 julia -v
+echo
 
 # It's useful to have a reminder of what you are running in the output file:
 echo "Program to run"
 cat hello.jl
+echo
 
 # Now run the job:
 echo "running the job..."
