@@ -1,5 +1,3 @@
-# hpc06
-
 The hpc06 is a cluster of computers that belongs to the TU Delft 3mE faculty and is managed by the central IT department.
 
 You can find detailed documentation here:
