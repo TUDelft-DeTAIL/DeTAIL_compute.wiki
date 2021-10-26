@@ -29,7 +29,7 @@ which julia
 ```
 
 > **_REMEMBER:_**
-Do not run compute intensive calculations on the login node. See [TORQUE jobs](./TORQUE).
+Do not run compute intensive calculations on the login node. See [TORQUE jobs](./TORQUE-jobs).
 
 You can run Julia on the login node interactively by typing `julia`. However, you should only do this to install packages:
 ```shell

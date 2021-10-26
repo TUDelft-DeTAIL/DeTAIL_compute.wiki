@@ -1,6 +1,6 @@
 To run your Julia program on a cluster, you will need a job file to tell the cluster what you need and how to run the program. It's a good idea to create a new directory that contains your job file, your program file(s) and any additional files you may need.
 
-In this directory, you can consider using Julia's built-in development environment manager to handle dependencies. See [Packages and Dependencies](./Dependencies).
+In this directory, you can consider using Julia's built-in development environment manager to handle dependencies. See [Packages and Dependencies](./Packages-and-Dependencies).
 
 You can find good documentation about the queueing system and how to run a job [here](https://hpcwiki.tudelft.nl/index.php/Main_Page). Below is an example job file. It is a shell script with special comment lines, starting with `#PBS`, which instruct TORQUE on how to handle the script.
 ```shell
