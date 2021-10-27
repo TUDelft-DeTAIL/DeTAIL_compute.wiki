@@ -6,3 +6,4 @@
 ## [GitHub](../wiki/GitHub)
 ## [GitLab](../wiki/GitLab)
 ## [Storage](../wiki/Storage)
+## [VS Code and hpc06](../VS-Code-and-hpc06)
