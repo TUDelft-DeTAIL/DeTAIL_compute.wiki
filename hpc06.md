@@ -37,4 +37,14 @@ To copy a file from hpc06 to you computer:
 scp <NetID>@hpc06.tudelft.net:<remote_directory>/<remote.file> <local.file>
 ```
 
+If you want to copy several files, you could consider grouping and compressing them into a 'tar' first:
+```shell
+tar zcvf <transfer name>.tar.gz <file01> <file02>
+```
+and then restoring them after the transfer:
+```shell
+tar zxvf <transfer name>.tar.gz
+```
+Note the difference between `zcvf` to create and `zxvf` to extract.
+
 There are more options and more user friendly ways to copy files. See the detailed documentation mentioned at the top of this page.
