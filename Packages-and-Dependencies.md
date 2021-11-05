@@ -55,7 +55,11 @@ echo
 
 # Now run the job:
 echo "running the job..."
-julia $JULIA_FILE  # this is suitable when running on one core on one node
+# the '--project=.' flag is equivalent to:
+# using Pkg
+# Pkg.activate(".")
+julia --project=. $JULIA_FILE
+
 ```
 
 and here is the output:
@@ -68,8 +72,6 @@ Version of Julia
 julia version 1.6.3
 
 Program to run
-using Pkg
-Pkg.activate(".")
 using Primes
 println(primes(0,10))
 
