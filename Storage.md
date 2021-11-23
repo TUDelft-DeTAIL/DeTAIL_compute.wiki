@@ -30,4 +30,11 @@ Requests for a Project Drive or for more storage should be sent to your [FIM (Fa
 
 For more information on accessing these drives from the hpc06 see ['How to access your Windows network shares'](https://hpcwiki.tudelft.nl/index.php/How_to_log_in#How_to_access_your_Windows_network_shares).
 
-If you are working on a TU Delft managed Windows laptop and you are on the campus network, or are connected via eduVPN, the network drives mentioned above will appear automatically in your File Explorer. For alternative ways to access these drives, [see here](https://webdata.tudelft.nl/).
+If you are working on a TU Delft managed Windows laptop and you are on the campus network, or are connected via eduVPN, the network drives mentioned above will appear automatically in your File Explorer.
+
+If you are working on a Mac, and are connected via eduVPN, you can access these drives from the Finder. Choose `Go -> Connect to Server` and then enter
+* `smb://tudelft.net/staff-homes/<\<first initial of your surname>/\<NetID>` for your personal drive
+* `smb://tudelft.net/staff-groups/` for the group drive, or
+* `smb://tudelft.net/staff-umbrella/` for a project drive
+
+For alternative ways to access these drives, [see here](https://webdata.tudelft.nl/).
