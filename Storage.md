@@ -32,7 +32,7 @@ For more information on accessing these drives from the hpc06 see ['How to acces
 
 If you are working on a TU Delft managed Windows laptop and you are on the campus network, or are connected via eduVPN, the network drives mentioned above will appear automatically in your File Explorer.
 
-If you are working on a Mac, and are connected via eduVPN, you can access these drives from the Finder. Choose `Go -> Connect to Server` and then enter
+If you are working on a Mac, and you are on campus or are connected via eduVPN, you can access these drives from the Finder. Choose `Go -> Connect to Server` and then enter
 * `smb://tudelft.net/staff-homes/<\<first initial of your surname>/\<NetID>` for your personal drive
 * `smb://tudelft.net/staff-groups/` for the group drive, or
 * `smb://tudelft.net/staff-umbrella/` for a project drive
