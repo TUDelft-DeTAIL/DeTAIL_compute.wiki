@@ -1,4 +1,4 @@
-To run your Julia program on a cluster, you will need a job file to tell the cluster what you need and how to run the program. It's a good idea to create a new directory that contains your job file, your program file(s) and any additional files you may need.
+To run your a program on a cluster, you will need a job file to tell the cluster what you need and how to run the program. It's a good idea to create a new directory that contains your job file, your program file(s) and any additional files you may need.
 
 In this directory, you can consider using Julia's built-in development environment manager to handle dependencies. See [Packages and Dependencies](./Packages-and-Dependencies).
 
