@@ -4,7 +4,7 @@ Before you use a package for the first time, you need to install it on the syste
 
 Some packages are dependent on other packages. Sometimes your code will depend on a specific version of a package. If you install that specific version, it may break a piece of code in another project that requires a different version.
 
-Packages and dependencies can get complicated quickly. Fortunately, Julia has its own built-in development environment manager. You can find the [documentation here](https://pkgdocs.julialang.org/v1.2/environments/). [Here is a useful Jupyter Notebook](https://github.com/AaltoRSE/julia-introduction/blob/master/notebooks/07_creating_packages.ipynb) developed by the Aalto Research Software Engineers that explains these concepts well.
+Packages and dependencies can get complicated quickly. Fortunately, Julia has its own built-in development environment manager. You can find the [documentation here](https://pkgdocs.julialang.org/v1.6/environments/). [Here is a useful Jupyter Notebook](https://github.com/AaltoRSE/julia-introduction/blob/master/notebooks/07_creating_packages.ipynb) developed by the Aalto Research Software Engineers that explains these concepts well.
 
 Here is an example that you can try on hpc06:
 ```shell
