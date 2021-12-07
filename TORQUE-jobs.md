@@ -57,7 +57,7 @@ The response will be:
 
 You can check the status of all your jobs running in the queue with:
 ```shell
-qstat -nau <netID>
+qstat -u <netID>
 ```
 If you need to abort a job, you will need to know the jobID:
 ```shell
