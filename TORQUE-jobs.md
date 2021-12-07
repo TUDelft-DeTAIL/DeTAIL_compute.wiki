@@ -83,3 +83,5 @@ Hello Susan
 ```
 
 To get the most out of the cores and nodes of a cluster, you can consider parallel computing. Julia has four ways to do this. You can find the [Julia documentation here](https://docs.julialang.org/en/v1/manual/parallel-computing/).
+
+If you want to work on a cluster that uses SLURM instead of TORQUE, you may find [this conversion cheat sheet](https://www.msi.umn.edu/slurm/pbs-conversion) useful.
