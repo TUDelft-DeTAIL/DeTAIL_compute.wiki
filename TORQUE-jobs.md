@@ -64,8 +64,8 @@ If you need to abort a job, you will need to know the jobID:
 qdel <jobID>
 ```
 Once the job has finished, you will find 2 files in the directory you submitted the job from:
-* `jobfile.o\<jobID>` with the output and
-* `jobfile.e\<jobID>` with the errors. Hopefully this is empty
+* `jobfile.o<jobID>` with the output and
+* `jobfile.e<jobID>` with the errors. Hopefully this is empty
 
 Here is the contents of the output file:
 ```shell
