@@ -18,8 +18,8 @@ You can find good documentation about the queueing system and how to run a job [
 # Change to the directory from where you submitted the job
 cd $PBS_O_WORKDIR
 
-# Activate the Julia version you want, hopefully coming soon
-# module load julia/1.6.3
+# Activate any modules you need
+# module load matlab/2020a
 
 # check your environment
 echo "\$PATH is"
